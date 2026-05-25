@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+/* ─── Tailwind v4: font utilities ─── */
+@theme {
+  --font-caveat: var(--caveat), cursive;
+  --font-lora:   var(--lora), serif;
+  --font-syne:   var(--syne), sans-serif;
+}
+
+/* ─── Renk sistemi ─── */
+:root {
+  --white:      #FAFAF7;
+  --brown:      #C4956A;
+  --brown-dark: #8B6245;
+  --green:      #4A6741;
+  --ink:        #1A1612;
+}
+
+/* ─── Reset ─── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--white);
+}
+
+body {
+  background-color: var(--white);
+  color: var(--ink);
+  font-family: var(--lora), serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ─── Animasyonlar ─── */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes fadeInWord {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes marqueeRight {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes marqueeLeft {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.04); }
+}
+
+@keyframes seritSol {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes seritSag {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
+
+
